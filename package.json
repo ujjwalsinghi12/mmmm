@@ -1,0 +1,17 @@
+{
+  "name": "document-converter-pro",
+  "version": "1.0.0",
+  "description": "A document converter that combines PDF OCR and Excel to CSV conversion",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build successful'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^31.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
